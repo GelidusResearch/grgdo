@@ -104,7 +104,6 @@ logger:
   logs:
     secplus_gdo: INFO
     secplus_gdo.vehicle: INFO
-    ultrasonic: INFO
     gdolib: INFO
     ot_main: ERROR
     esp-idf: ERROR

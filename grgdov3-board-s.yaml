@@ -37,6 +37,14 @@ esp32:
 
 logger:
   baud_rate: 115200 # Set to 0 for GRGDO1 v1.0 hardware with the VL53L1X sensor
+#Recommended log settings
+  level: DEBUG
+  logs:
+    secplus_gdo: INFO
+    secplus_gdo.vehicle: INFO
+    gdolib: INFO
+    ot_main: ERROR
+    esp-idf: ERROR
 
 # Enable Home Assistant API
 api:

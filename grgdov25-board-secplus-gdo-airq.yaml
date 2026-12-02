@@ -82,6 +82,15 @@ dashboard_import:
 
 # Enable logging
 logger:
+  baud_rate: 115200
+#Recommended log settings
+  level: DEBUG
+  logs:
+    secplus_gdo: INFO
+    secplus_gdo.vehicle: INFO
+    gdolib: INFO
+    ot_main: ERROR
+    esp-idf: ERROR
 
 # Enable Home Assistant API
 api:

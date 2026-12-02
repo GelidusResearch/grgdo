@@ -66,8 +66,8 @@ packages:
 #      - path: packages/ratgdo-drycontact.yaml              # enable RATGDO Dry Contact support and outputs
 #      - path: packages/secplusgdo-base.yaml                # enable base SecPlus GDO functionality
 #      - path: packages/secplusgdo-secplusv1.yaml           # configure SecPlus GDO Security+v1 outputs
-#      - path: packages/secplusgdo-secplusv2.yaml           # configure SecPlus GDO Security+v2 outputs
-      - path: packages/secplusgdo-auto.yaml                # configure SecPlus GDO auto protocol
+      - path: packages/secplusgdo-secplusv2.yaml           # configure SecPlus GDO Security+v2 outputs
+#      - path: packages/secplusgdo-auto.yaml                # configure SecPlus GDO auto protocol
 #      - path: packages/secplusgdo-tof.yaml                 # enable ToF sensor
 #      - path: packages/grgdo-dht22.yaml                    # enable DHT22 sensor (any firmware)
 #      - path: packages/grgdo-aht20.yaml                    # enable AHT20 sensor
@@ -83,6 +83,8 @@ dashboard_import:
 
 # Enable logging
 logger:
+#Recommended log settings
+  baud_rate: 115200
   level: DEBUG
   logs:
     secplus_gdo: INFO

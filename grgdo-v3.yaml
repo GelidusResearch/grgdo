@@ -84,7 +84,7 @@ packages:
 #      - path: packages/grgdo-secplusgdo-ultrasound.yaml    # enable Ultrasonic as a distance sensor
 #      - path: packages/secplusgdo-base.yaml                # enable base SecPlus GDO functionality
 #      - path: packages/secplusgdo-secplusv1.yaml           # configure SecPlus GDO Security+v1 outputs
-      - path: packages/secplusgdo-secplusv2.yaml           # configure SecPlus GDO Security+v2 outputs
+#      - path: packages/secplusgdo-secplusv2.yaml           # configure SecPlus GDO Security+v2 outputs
 #      - path: packages/grgdo-aht20.yaml                      # enable AHT20 sensor
 #      - path: packages/grgdo-aht20-fahrenheit.yaml           # enable AHT20 with Fahrenheit sensor
 #      - path: packages/grgdo-dht22-fahrenheit.yaml           # enable DHT22 with Fahrenheit sensor
@@ -92,13 +92,22 @@ packages:
 #      - path: packages/grgdo-secplusgdo-ultrasound-2x.yaml   # enable two Ultrasonic distance sensors (Vehicle 1 and Vehicle 2)
 #      - path: packages/grgdo-secplusgdo-ultrasound-aux2.yaml # enable Ultrasonic as a distance sensor on AUX2
 #      - path: packages/vehicle.state.v1.yaml                 # enable independent Vehicle 1 and Vehicle 2 state machines (requires ultrasound-2x)
-#      - path: packages/secplusgdo-auto.yaml                  # enable auto protocol enabled SecPlus GDO functionality
+      - path: packages/secplusgdo-auto.yaml                  # enable auto protocol enabled SecPlus GDO functionality
 #      - path: packages/secplusgdo-drycontact.yaml            # enable Dry Contact support and outputs
     ref: main
     refresh: 0s
 
 # Enable logging
 logger:
+  baud_rate: 115200
+#Recommended log settings
+  level: DEBUG
+  logs:
+    secplus_gdo: INFO
+    secplus_gdo.vehicle: INFO
+    gdolib: INFO
+    ot_main: ERROR
+    esp-idf: ERROR
 
 # Enable Home Assistant API
 api:

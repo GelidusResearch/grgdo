@@ -98,11 +98,13 @@ packages:
 
 # Enable logging
 logger:
+#Recommended log settings
+  baud_rate: 115200
   level: DEBUG
   logs:
-    secplus_gdo: DEBUG
-    secplus_gdo.vehicle: DEBUG
-    gdolib: DEBUG
+    secplus_gdo: INFO
+    secplus_gdo.vehicle: INFO
+    gdolib: INFO
     ot_main: ERROR
     esp-idf: ERROR
 
